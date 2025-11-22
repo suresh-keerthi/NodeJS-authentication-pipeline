@@ -13,7 +13,14 @@ const userSchema = new Schema({
         type : String,
         required : true,
 
-    }
+    },
+
+    refreshToken : {
+     
+        type : String,
+        required : true ,
+        default : " ",
+    } 
 })
 
 userSchema.pre("save",async function (next){
